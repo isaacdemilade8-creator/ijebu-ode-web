@@ -31,7 +31,7 @@ function App() {
     const timer = setTimeout(() => {
       setIsLoaded(true)
       setTimeout(() => setShowUI(true), 1000)
-    }, 2500)
+    }, 5000)
     return () => clearTimeout(timer)
   }, [])
 
